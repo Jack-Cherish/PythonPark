@@ -86,7 +86,7 @@
 * AI 实验室
   * [百变人脸，趣味容颜，ALAE 人脸玩出新高度！](https://mp.weixin.qq.com/s/9C8OY7bchZNfqUCFSFuhjQ)
   * [你的红色高跟鞋，AI 换脸技术初体验](https://mp.weixin.qq.com/s/5kIN2Da-Bw-furkG-_N9nA)
-  * [心中无码便是高清，马赛克“脑补”算法 PULSE](https://mp.weixin.qq.com/s/T5LHHHgxwwZLn7RI3u3T3Q)
+  * [心中无码便是高清，马赛克“脑补”算法 PULSE]* [心中无码便是高清，马赛克“脑补”算法 PULSE]* [心中无码便是高清，马赛克“脑补”算法 PULSE]* [心中无码便是高清，马赛克“脑补”算法 PULSE](https://mp.weixin.qq.com/s/T5LHHHgxwwZLn7RI3u3T3Q)
   * [秃头生成器，Hairstyle Transfer 你值得拥有！](https://mp.weixin.qq.com/s/3rmChrBmXGLiPvp14Vo-Fg)
   * [太强了！基于深度学习的文本自动解密算法。](https://mp.weixin.qq.com/s/weQ4cjblwQF9JDZ9vbzYMg)
   * [AI算法让图片动起来，特朗普和蒙娜丽莎深情合唱《Unravel》](https://mp.weixin.qq.com/s/CyWyrVvWs3-iFKOUdDg0pQ)
@@ -99,7 +99,7 @@
   * [为艺术而生的惊艳算法](https://mp.weixin.qq.com/s/BnuNQYk4AXbyQpZFwu02qg)
   * [「完美复刻」的人物肖像画生成](https://mp.weixin.qq.com/s/FoFgkCxMhwxjGieCe8Rg2A)
   * [带你「周游世界」的 MODNet 算法](https://mp.weixin.qq.com/s/kkM75PH-0Dtw4xCdgmTQdg)
-  * [川普的退休生活，AI 宅舞很专业。](https://mp.weixin.qq.com/s/p5dPfSOOVWsEor6X-hBSkA)
+https://mp.weixin.qq.com/s/5kIN2Da-Bw-furkG-_N9nA*[川普的退休生活，AI 宅舞很专业。](https://mp.weixin.qq.com/s/p5dPfSOOVWsEor6X-hBSkA)
   * [用自己训练的AI玩王者荣耀是什么体验？](https://mp.weixin.qq.com/s/mj8PG-wRqSbEIR38fongHA)
   * [人脸编辑再得一分，牛逼！](https://mp.weixin.qq.com/s/KA7ZsxDSHGoItTdFcdx87Q)
   * [二次元的正确打开方式](https://mp.weixin.qq.com/s/dsI4wyRddYzmZoZrg1oV6w)
