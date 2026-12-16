@@ -1,27 +1,27 @@
 这里是学习 Python 的乐园，**保姆级教程**：AI实验室、宝藏视频、数据结构、学习指南、机器学习实战、深度学习实战、Python基础、网络爬虫、大厂面经、程序人生、资源分享。**我会逐渐完善它，持续输出中！**
 
-原创文章每周最少两篇，**后续最新文章**会在[【公众号】](https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg)首发，视频[【B站】](https://space.bilibili.com/331507846)首发，大家可以加我[【微信】](https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg)进**交流群**，技术交流或提意见都可以，欢迎**Star**！
+原创文章每周最少两篇，**后续最新文章**会在[【公众号】](https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg)首发，视频[[B站]](https://space.bilibili.com/331507846)首发，大家可以加我[【微信】](https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg)进**交流群**，技术交流或提意见都可以，欢迎**星标**！
 
-<!--!* [In English](https://github.com/Jack-Cherish/PythonPark/blob/master/README_en.md "In English")<br>-->
+<！--！*[用英语](https://github.com/Jack-Cherish/PythonPark/blob/master/README_en.md"in English")<溴>-->
 
 [【思维导图】](#思维导图)见文末~
 
-<p align="center">
-    <a href="https://github.com/Jack-Cherish/PythonPark" target="_blank">
+<palign="中心">
+    <一个href="https://github.com/Jack-Cherish/PythonPark" 目标="_空白">
         <!--<img src="http://photos.cuijiahua.com/github/logo.png" width="200" height="200"/>-->
-        <!--<img src="https://ftp.bmp.ovh/imgs/2021/01/cb3d04cb065fcdad.png" width="200" height="200"/>-->
-        <img src="https://raw.githubusercontent.com/Jack-Cherish/PythonPark/master/images/logo.png" width="200" height="200"/>
-    </a>
+        <！--<img src="https://ftp.bmp.ovh/imgs/2021/01/cb3d04cb065fcdad.png"width="200"height="200"/>-->
+<img src="https://raw.githubusercontent.com/Jack-Cherish/PythonPark/master/images/logo.png"宽度="200"高度="200"/>
+    </一个>
 </p>
 
-<p align="center">
-  <a href="https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg" target="_blank"><img src="https://img.shields.io/badge/weChat-微信群-blue.svg" alt="微信群"></a>
-  <a href="https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg" target="_blank"><img src="https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-Jack%20Cui-lightgrey.svg" alt="公众号"></a>
-  <a href="https://space.bilibili.com/331507846"><img src="https://img.shields.io/badge/bilibili-哔哩哔哩-critical" alt="B站"></a>
-  <a href="https://www.zhihu.com/people/Jack--Cui" target="_blank"><img src="https://img.shields.io/badge/zhihu-知乎-informational" alt="知乎"></a>
-  <a href="https://blog.csdn.net/c406495762" target="_blank"><img src="https://img.shields.io/badge/csdn-CSDN-red.svg" alt="CSDN"></a>
-  <a href="https://www.toutiao.com/c/user/token/MS4wLjABAAAA5gJtmezUJ6vli2hZvnN13iLnzKLpuF8gGHeS0iVlmNs/" target="_blank"><img src="https://img.shields.io/badge/toutiao-%E5%A4%B4%E6%9D%A1-important.svg" alt="头条"></a>
-  <a href="https://juejin.im/user/5ea2ca74e51d4546b50d5f9f" target="_blank"><img src="https://img.shields.io/badge/juejin-掘金-blue.svg" alt="掘金"></a>
+<palign="中心">
+  <一个href="https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg" 目标="_空白"><IMGsrc="https://img.shields.io/badge/weChat-微信群-blue.svg" alt="微信群"></一个>
+<一个href="https://cuijiahua.com/wp-content/uploads/2020/05/gzh-w.jpg"目标="_空白"><IMGsrc="https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-Jack%20Cui-lightgrey.svg"alt="公众号"></一个>
+  <一个href="https://space.bilibili.com/331507846"><IMGsrc="https://img.shields.io/badge/bilibili-哔哩哔哩-critical" alt="B站"></一个>
+  <一个href="https://www.zhihu.com/people/Jack--Cui" 目标="_空白"><IMGsrc=https://img.shields.io/badge/zhihu-明知-信息" alt="知乎"></一个>
+  <一个href="https://blog.csdn.net/c406495762" 目标="_空白"><IMGsrc="https://img.shields.io/badge/csdn-CSDN-red.svg" alt="CSDN"></一个>
+  <一个href="https://www.toutiao.com/c/user/token/MS4wLjABAAAA5gJtmezUJ6vli2hZvnN13iLnzKLpuF8gGHeS0iVlmNs/" 目标="_空白"><IMGsrc="https://img.shields.io/badge/toutiao-%E5%A4%B4%E6%9D%A1-important.svg" alt="头条"></一个>
+  <一个href="https://juejin.im/user/5ea2ca74e51d4546b50d5f9f" 目标="_空白"><IMGsrc="https://img.shields.io/badge/juejin-掘金-blue.svg" alt="掘金"></一个>
 </p>
 
 # 目录（善用Ctrl+F）
@@ -45,15 +45,15 @@
   * [太猛了！AI这波杀疯了，原来还能这么聊天！](https://www.bilibili.com/video/BV1yP4y1Q7PH)
   * [AI大胆预测世界杯冠军，用了100年的数据？](https://www.bilibili.com/video/BV1324y117jq)
   * [AI作画保姆级教程来了！逆天，太强了！](https://www.bilibili.com/video/BV1q84y1i78L/)
-  * [99%的人都不知道照片隐藏的惊天秘密，实在是太优雅了！](https://www.bilibili.com/video/BV1XV4y1p7nS)
-  * [学了十年代码，写的真人AI体感游戏](https://www.bilibili.com/video/BV1F3411G7Pt)
-  * [只有想不到，没有做不到的超强AI！](https://www.bilibili.com/video/BV1mv4y1N72d/)
-  * [耗时三个月做了一个元宇宙，惨被割韭菜？](https://www.bilibili.com/video/BV16L411A7n2)
-  * [AI 再出妙招，大眼萌娃在线循环！](https://www.bilibili.com/video/BV1RL411F7WP) 
+  * [99%的人都不知道照片隐藏的惊天秘密，实在是太优雅了！](https://www.bilibili.com/video/BV1XV4y1p7nS)* [99%的人都不知道照片隐藏的惊天秘密，实在是太优雅了！](https://www.bilibili.com/video/BV1XV4y1p7nS)
+*[学了十年代码，写的真人AI体感游戏](https://www.bilibili.com/video/BV1F3411G7Pt)* [学了十年代码，写的真人AI体感游戏](https://www.bilibili.com/video/BV1F3411G7Pt)
+  * [只有想不到，没有做不到的超强AI！](https://www.bilibili.com/video/BV1mv4y1N72d/)* [只有想不到，没有做不到的超强AI！](https://www.bilibili.com/video/BV1mv4y1N72d/)
+*[耗时三个月做了一个元宇宙，惨被割韭菜？](https://www.bilibili.com/video/BV16L411A7n2)* [耗时三个月做了一个元宇宙，惨被割韭菜？](https://www.bilibili.com/video/BV16L411A7n2)
+*[AI再出妙招，大眼萌娃在线循环！](https://www.bilibili.com/video/BV1RL411F7WP)
   * [2022年保姆级AI算法教程，开发环境搭建一条龙](https://www.bilibili.com/video/BV14R4y1g7qs)
   * [AI杀疯了！2021年高能的AI算法，超乎想象！](https://www.bilibili.com/video/BV1RF411B7hT)
   * [一名大厂程序员的成长之路，我的九年时光！](https://www.bilibili.com/video/BV1Zr4y1y7f9)
-  * [Python学习路线一条龙，保姆级教程，自学编程不迷茫！](https://www.bilibili.com/video/BV1Xf4y1j7Np)
+*[Python学习路线一条龙，保姆级教程，自学编程不迷茫！](https://www.bilibili.com/video/BV1Xf4y1j7Np)
   * [十分钟骗走五万五千元！AI声音模仿有多逼真？5秒钟克隆你的语音！](https://www.bilibili.com/video/BV16b4y1a7Dq)
   * [程序员必备的8个学习网站，再也不用交智商税了](https://www.bilibili.com/video/BV1oC4y147S2)
   * [计算机应届毕业生薪资有多高？算法工程师面试贴心指南](https://www.bilibili.com/video/BV1DZ4y1T7oq)
@@ -73,11 +73,11 @@
   * [算法基础：BFS和DFS的直观解释](https://cuijiahua.com/blog/2018/01/alogrithm_10.html)
   * [剑指Offer系列刷题笔记汇总](https://cuijiahua.com/blog/2018/02/basis_67.html)
   * [我收藏的谷歌和阿里大佬的刷题笔记](https://mp.weixin.qq.com/s/PZQfV0fh4E-qQv9Ox7EG4Q)
-* AI 基础
+*AI基础
   * [保姆级GPU白嫖攻略](https://mp.weixin.qq.com/s/zYU3RY6dgH4pCWyW-WCRwQ)
   * [「修炼开始」一文带你入门深度学习](https://mp.weixin.qq.com/s/ABvmPbFU9XfkOWj42Tv9jQ)
-  * [保姆级教程：硬核图解Transformer](https://mp.weixin.qq.com/s/jx-2Ai2YKbwODW6uJaF3hQ)
-  * [Pytorch小抄宝典！](https://mp.weixin.qq.com/s/Bzt40iJRcKIHqeiQZ733uQ)
+  * [保姆级教程：硬核图解变压器](https://mp.weixin.qq.com/s/jx-2Ai2YKbwODW6uJaF3hQ)
+  * [PyTorch小抄宝典！](https://mp.weixin.qq.com/s/Bzt40iJRcKIHqeiQZ733uQ)
   * [万字长文，Pytorch60分钟闪电战](https://mp.weixin.qq.com/s/JzdaZuxX_Xga_iMef79g-g)
   * [嘿，来聚个类！](https://mp.weixin.qq.com/s/oxB5icj8KOfFja8XTHf7jg)
   * [硬核图解，再填猛将：YOLO详解](https://mp.weixin.qq.com/s/Mhsz9SwjquS7gzvLUNm8pQ)
@@ -144,9 +144,9 @@
   * [趣味AI项目又来了](https://mp.weixin.qq.com/s/qjAACD6rXM96NNDCnGxa5A)
   * [该死，这糟糕的心动感，梅开三度](https://mp.weixin.qq.com/s/52tu7mrUaZuvw-YxBWcKAA)
   * [InstructPix2Pix，玩疯了](https://mp.weixin.qq.com/s/AYtMrkzAhbMFO4CEpf3kZw)
-  * [又整新活，Rome](https://mp.weixin.qq.com/s/Sp30Gg-EjqUQXExjwaEinA)
+  * [整新活,罗马](https://mp.weixin.qq.com/s/Sp30Gg-EjqUQXExjwaEinA)
   * [Alas、mm-cot、Ambient](https://mp.weixin.qq.com/s/P3qNGJrEcjwQG-Bri-I0Qw)
-  * [AI又进化了，突破性革命来了！](https://mp.weixin.qq.com/s/BwGvdmbuq561mS0MMS0wGA)
+https://mp.weixin.qq.com/s/kLEvmDPLiW0BWSZS4eSvdw* [AI又进化了，突破性革命来了！](https://mp.weixin.qq.com/s/BwGvdmbuq561mS0MMS0wGA)
   * [AI声音克隆又进化了](https://mp.weixin.qq.com/s/xRnODTE4oUwAhNrTYZLHDw)
   * [4个令人惊艳的ChatGPT项目，开源了！AIGC也太猛了...](https://mp.weixin.qq.com/s/GzpedT2vvOJ0Mb0QhrPScw)
   * [开箱即用，5个令人惊艳的AI项目，开源了！](https://mp.weixin.qq.com/s/ILFav2Hk8l7fmTzHVGBbqw)
@@ -214,7 +214,7 @@
   * [AI恶搞《黑神话：悟空》爆火！](https://mp.weixin.qq.com/s/blNQaRgjgdNU-JlfomYMcA)
   * [韩国N号房卷土重来？AI造假？！](https://mp.weixin.qq.com/s/pEBiXEs0ltIUGuuKGMsIBA)
   * [终于不用为GPU算力发愁了，FLUX LoRA训练一键启动！](https://mp.weixin.qq.com/s/m0eMLLkftMWYHCSnmNl1fQ)
-  * [【实测体验】OpenAI震撼发布o1大模型！](https://mp.weixin.qq.com/s/EvVqKaoJtpIHt-q1vXy9WQ)
+  * [【观测实验】open ai震撼发布o1大模型！](https://mp.weixin.qq.com/s/EvVqKaoJtpIHt-q1vXy9WQ)
   * [又火两个惊艳的AI项目，已开源！](https://mp.weixin.qq.com/s/u8tHtlasDRlRgW9dgPkAEQ)
   * [又火三个惊艳的AI项目，已开源！](https://mp.weixin.qq.com/s/i0pzaLfOvbTgrhDMzXrIUQ)
   * [OpenAI 奥特曼成“光杆司令”了！](https://mp.weixin.qq.com/s/Wi_hacpwP-YUl7oABqHX0g)
@@ -281,7 +281,7 @@
   * [一千万成就到手，结婚一年了！](https://mp.weixin.qq.com/s/YMrfBJRmdTdhTyxGrH2GlQ)
   * [发年终奖了！再来10 万红包封面！](https://mp.weixin.qq.com/s/tUrFse4ey3INgOopiDHkPA)
   * [突然决定，起飞去广州！](https://mp.weixin.qq.com/s/68h77exbbINKqYeMWGyoMg)
-  * [30岁了，冒死说几句大实话！](https://mp.weixin.qq.com/s/j0yzonrhPPcemDRF6QBVkw)
+https://mp.weixin.qq.com/s/pg3faDoaxAXSwfVbRWYpBg*[30岁了，冒死说几句大实话！](https://mp.weixin.qq.com/s/j0yzonrhPPcemDRF6QBVkw)
   * [危！ChatGPT一出，这几大职业可能先丢饭碗！](https://mp.weixin.qq.com/s/Z7BY3MUctbBOeFvJTpac7Q)
   * [第一批因ChatGPT坐牢的人，已经上路了](https://mp.weixin.qq.com/s/9b-YO5kxIeD0K38_Mw6c2A)
   * [今天打开个税APP，我直接人麻了！](https://mp.weixin.qq.com/s/LrO5N7Zke67WheBUuC3uxQ)
@@ -326,10 +326,10 @@
   * [我最成功的一笔投资！](https://mp.weixin.qq.com/s/5o59jziThjC_cnZc8I3jtQ)
   * [今年，我最成功的一笔投资！](https://mp.weixin.qq.com/s/80jJbVZinbEz-ocwQsjfPw)
   * [今年，我只赚了一点点](https://mp.weixin.qq.com/s/iyIjZ0QkUvzeNgcN27gm7w)
-* Pytorch深度学习实战
+*PyTorch深度学习实战
   * [Pytorch深度学习实战教程（一）：语义分割基础与环境搭建](https://mp.weixin.qq.com/s/KI-9z7FBjfoWfZK3PEPXJA)
   * [Pytorch深度学习实战教程（二）：UNet语义分割网络](https://mp.weixin.qq.com/s/6tZVUbyEjLVewM8vGK9Zhw)
-  * [Pytorch深度学习实战教程（三）：UNet模型训练](https://mp.weixin.qq.com/s/7FY77k3xtK-UyfoXpFXgBQ)
+  * [pytorch深度学习战争教程(三)：unet模型训练](https://mp.weixin.qq.com/s/7FY77k3xtK-UyfoXpFXgBQ)
   * [Pytorch深度学习实战教程（四）：必知必会的炼丹法宝](https://mp.weixin.qq.com/s/RhvCeesbzAQmK0yv8D6LjQ)
   * [Pytorch深度学习实战教程（五）：今天，你垃圾分类了吗？](https://mp.weixin.qq.com/s/Yt2M-cjLdRgOowNNm2Ll8Q)
   * [Pytorch 深度学习实战教程（六）：仝卓自爆，快本打码。](https://mp.weixin.qq.com/s/za4DsGMcLZYCbTir9QFPKQ)
@@ -370,7 +370,7 @@
   * [秋招在即，你准备好了吗？](https://mp.weixin.qq.com/s/tSnqXI2h_R5Ag34T0h-zZg)
   * [春招视觉算法实习面经](https://cuijiahua.com/blog/2019/11/life-52.html)
   * [成功上岸阿里，深度学习知识考点总结](https://mp.weixin.qq.com/s/5LbcPsffKr_1qCEWlTrgRQ)
-  * [秀 offer](https://mp.weixin.qq.com/s/N8X8XakXFaLWrwsVwFBs8g)
+  * [秀提供](https://mp.weixin.qq.com/s/N8X8XakXFaLWrwsVwFBs8g)
 * 工具
   * [保姆级Git入门教程，万字详解](https://mp.weixin.qq.com/s/2eA7VfHDd0MRGz_YgVrbiw)
   * [提高国内访问Github速度的9种方法](https://mp.weixin.qq.com/s/3LfveCU2Hm7N6OnV3Gtx3Q)
@@ -393,13 +393,16 @@
   
 更多内容，敬请期待！
 
-<a name="思维导图"></a>
+<一个name="思维导图"></一个>
 
 <!--![image](http://photos.cuijiahua.com/github/dt.jpg)-->
-<!--![image](https://ftp.bmp.ovh/imgs/2021/01/1d5ded7f914607ec.jpg)-->
-<!-- ![image](https://raw.githubusercontent.com/Jack-Cherish/PythonPark/master/images/dt.jpg) -->
-![image](http://photos.cuijiahua.com/python_lujingtu.png)
+<！--！[图片](https://ftp.bmp.ovh/imgs/2021/01/1d5ded7f914607ec.jpg)-->
+<！--！[图片](https://raw.githubusercontent.com/Jack-Cherish/PythonPark/master/images/dt.jpg)-->
+![图片](http://photos.cuijiahua.com/python_lujingtu.png)
 
-<a name="微信"></a>  <a name="公众号"></a>
+<一个name="微信"></一个>  <一个name="公众号"></一个>
 
-<img src="https://ftp.bmp.ovh/imgs/2020/07/112254f0199e3d4f.jpg" alt="wechat" width="400" height="200" align="bottom" />
+<IMGsrc="https://ftp.bmp.ovh/imgs/2020/07/112254f0199e3d4f.jpg"alt="chadicle"宽度="400"高度="200"align="bottom"/>
+### 温馨提示
+本仓库教程发布时间较早，部分代码依赖库版本已经更新。运行示例代码时，请核对对应的 Python、PyTorch、爬虫相关库版本。
+学习爬虫请遵守目标网站 `robots.txt` 协议以及相关法律法规，不要恶意爬取数据。
